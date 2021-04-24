@@ -11,3 +11,4 @@ Todo in Version 0.3:
 * Do documentation on wiki-based web
 * Do documentation: add DNS and NON-DNS connect to SQL DB
 * Variables for destination RDS Table
+* Google adsense data set
